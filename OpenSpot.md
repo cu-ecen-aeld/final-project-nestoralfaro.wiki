@@ -25,6 +25,7 @@ OpenSpot aims to provide a practical solution for parking spot detection, thereb
 # Shared Material
 - [OpenCV in Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot)
 - [RPI Hardware Support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+- [RPI in Buildroot](https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/)
 
 # Source Code Organization
 - [Buildroot]()
