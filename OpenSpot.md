@@ -31,4 +31,4 @@ OpenSpot aims to provide a practical solution for parking spot detection, thereb
 - [Buildroot]()
 - [Application]()
 
-[#Schedule Page](https://github.com/users/nestoralfaro/projects/1/views/1?groupedBy%5BcolumnId%5D=125354434)
+# [Schedule Page](https://github.com/users/nestoralfaro/projects/1/views/1?groupedBy%5BcolumnId%5D=125354434)
