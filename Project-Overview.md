@@ -9,13 +9,15 @@ OpenSpot involves the development of an embedded system hosted on a Raspberry Pi
 # Motivation
 OpenSpot aims to provide a practical solution for parking spot detection, thereby enhancing the overall parking experience by reducing the time and frustration associated with finding available spaces. This system addresses the common issue of overcrowded parking lots and inefficient space utilization, leading to a more streamlined and user-friendly experience for drivers. By leveraging embedded systems technology, OpenSpot is not only a standalone solution but also possesses the potential to be integrated into larger, more complex systems. This includes applications in smart vehicles equipped with automated parking assistance and urban surveillance networks that monitor and manage public parking facilities. Additionally, the system sends email notifications to users, providing real-time updates on parking availability, further enhancing convenience. Ultimately, OpenSpot represents a significant step towards smarter, more efficient urban infrastructure and contributes to the broader goal of developing intelligent transportation systems.
 
-# Block Diagram
-```mermaid
-graph TD;
-    A-->B;
-    A-->C;
-    B-->D;
-    C-->D;
+# Block Diagram (WIP)
+```graph TD
+    A[Raspberry Pi with Buildroot] --> B[Logitech C270 Webcam]
+    B --> C[Capture Live Video Frames]
+    C --> D[Process Frames with OpenCV]
+    D --> E[Detect Parking Spots]
+    E --> F[Determine if Spots are Free]
+    F --> G[Push Notification to Listener]
+    F --> H[Send Email Notification to User]
 ```
 
 # Target Build System
