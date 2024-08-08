@@ -39,7 +39,7 @@ sequenceDiagram
 - Socket Server
 
 # New Content
-- Email server
+- Email service
 
 # Shared Material
 - [OpenCV in Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot)
