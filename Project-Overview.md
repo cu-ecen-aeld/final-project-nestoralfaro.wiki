@@ -1,8 +1,22 @@
 # Overview
-OpenSpot involves the development of an embedded system hosted on a Raspberry Pi using Buildroot, designed to detect available parking spots in a parking lot using a Logitech C270 webcam. The system captures live video frames and processes them to identify free parking spaces. The core functionality is implemented in C++ using the OpenCV library for image processing tasks. It captures an image frame from the webcam, processes it to detect parking spots, and determines if these spots are free based on placeholder logic. The results are then pushed as a notification to the listener and sent via email, indicating the number of available parking spots. This project is the culmination of my coursework, demonstrating my knowledge in embedded systems by integrating hardware and software to create a practical, real-time parking spot detection solution.
+OpenSpot involves the development of an embedded system hosted on a Raspberry Pi using Buildroot, designed to detect available parking spots in a parking lot using a Logitech C270 webcam. The system captures live video frames and processes them to identify free parking spaces. The core functionality is implemented in C++ using the OpenCV library for image processing tasks. It captures an image frame from the webcam, processes it to detect parking spots, and determines if these spots are free based on placeholder logic. The results are then pushed via email, indicating the number of available parking spots. This project is the culmination of my coursework, demonstrating my knowledge in embedded systems by integrating hardware and software to create a practical, real-time parking spot detection solution.
+
+# Goals
+- Build custom Linux image for the Raspberry Pi using Buildroot.
+- Capture live video frames using a Logitech C270 webcam through a kernel driver.
+- Push notifications via email with real-time updates on parking availability.
 
 # Motivation
 OpenSpot aims to provide a practical solution for parking spot detection, thereby enhancing the overall parking experience by reducing the time and frustration associated with finding available spaces. This system addresses the common issue of overcrowded parking lots and inefficient space utilization, leading to a more streamlined and user-friendly experience for drivers. By leveraging embedded systems technology, OpenSpot is not only a standalone solution but also possesses the potential to be integrated into larger, more complex systems. This includes applications in smart vehicles equipped with automated parking assistance and urban surveillance networks that monitor and manage public parking facilities. Additionally, the system sends email notifications to users, providing real-time updates on parking availability, further enhancing convenience. Ultimately, OpenSpot represents a significant step towards smarter, more efficient urban infrastructure and contributes to the broader goal of developing intelligent transportation systems.
+
+# Block Diagram
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
 
 # Target Build System
 - Buildroot
