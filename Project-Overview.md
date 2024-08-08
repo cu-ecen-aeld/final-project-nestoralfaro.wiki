@@ -1,4 +1,4 @@
-# Project Overview
+# Overview
 OpenSpot involves the development of an embedded system hosted on a Raspberry Pi using Buildroot, designed to detect available parking spots in a parking lot using a Logitech C270 webcam. The system captures live video frames and processes them to identify free parking spaces. The core functionality is implemented in C++ using the OpenCV library for image processing tasks. It captures an image frame from the webcam, processes it to detect parking spots, and determines if these spots are free based on placeholder logic. The results are then pushed as a notification to the listener and sent via email, indicating the number of available parking spots. This project is the culmination of my coursework, demonstrating my knowledge in embedded systems by integrating hardware and software to create a practical, real-time parking spot detection solution.
 
 # Motivation
