@@ -47,7 +47,7 @@ sequenceDiagram
 - [RPI in Buildroot](https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/)
 
 # Source Code Organization
-- [Buildroot]()
-- [Application]()
+- [Buildroot](https://github.com/cu-ecen-aeld/final-project-nestoralfaro)
+- [Application](https://github.com/nestoralfaro/final-project-assignment-nestoralfaro)
 
 # [Schedule Page](https://github.com/users/nestoralfaro/projects/1/views/1?groupedBy%5BcolumnId%5D=125354434)
