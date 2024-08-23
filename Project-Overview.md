@@ -33,10 +33,12 @@ sequenceDiagram
 # Open Source Projects Used
 - [OpenCV](https://opencv.org/)
 - [Neovim](https://neovim.io/)
-- []
+- [Buildroot](https://buildroot.org/downloads/manual/manual.html)
+- Something for the email service (TBD)
 
 # Previously Discussed Content
-- Socket Server
+- Socket Server: for turning the application as a daemon, handling multiple threads, and implementing a simple server.
+- Assignment 3 & 9: to use a similar structure-e.g., external tree, testing, etc.
 
 # New Content
 - Email service
