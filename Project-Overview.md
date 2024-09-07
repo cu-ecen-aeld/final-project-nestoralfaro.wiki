@@ -3,24 +3,19 @@ OpenSpot involves the development of an embedded system hosted on a Raspberry Pi
 
 # Goals
 - Build custom Linux image for the Raspberry Pi using Buildroot.
-- Capture live video frames using a Logitech C270 webcam through a kernel driver.
+- Capture live video frames using a Logitech C270 webcam.
 - Push notifications via email with real-time updates on parking availability.
 
 # Motivation
 OpenSpot aims to provide a practical solution for parking spot detection, thereby enhancing the overall parking experience by reducing the time and frustration associated with finding available spaces. This system addresses the common issue of overcrowded parking lots and inefficient space utilization, leading to a more streamlined and user-friendly experience for drivers. By leveraging embedded systems technology, OpenSpot is not only a standalone solution but also possesses the potential to be integrated into larger, more complex systems. This includes applications in smart vehicles equipped with automated parking assistance and urban surveillance networks that monitor and manage public parking facilities. Additionally, the system sends email notifications to users, providing real-time updates on parking availability, further enhancing convenience. Ultimately, OpenSpot represents a significant step towards smarter, more efficient urban infrastructure and contributes to the broader goal of developing intelligent transportation systems.
 
-# Block Diagram (WIP)
+# Block Diagram
 ```mermaid
-sequenceDiagram
-    RaspberryPi ->> Webcam: Initialize and capture frame
-    Webcam -->> RaspberryPi: Send captured frame
-    RaspberryPi ->> OpenCV: Process frame for parking spot detection
-    OpenCV -->> RaspberryPi: Return processed data
-    RaspberryPi ->> PlaceholderLogic: Check if spots are free
-    PlaceholderLogic -->> RaspberryPi: Return free spots count
-    RaspberryPi ->> Listener: Push notification with spots count
-    RaspberryPi ->> EmailService: Send email notification with spots count
-    EmailService -->> User: Receive email notification
+flowchart LR
+	A["System boots up<br>(Buildroot)"] --> B("Capture new frame<br>(Logitech C270)")
+	B --> C{"State changed?<br>(OpenCV)"}
+	C -->|Yes| D("Log & Email Results<br>(syslog & msmtp)")
+	C -->|No| B
 ```
 
 # Target Build System
@@ -31,22 +26,24 @@ sequenceDiagram
 - 1 Logitech Webcam C270
 
 # Open Source Projects Used
-- [OpenCV](https://opencv.org/)
-- [Neovim](https://neovim.io/)
-- [Buildroot](https://buildroot.org/downloads/manual/manual.html)
-- Something for the email service (TBD)
+- [OpenCV](https://github.com/opencv/opencv): for processing camera input.
+- [vim](https://github.com/vim/vim): for text editing.
+- [tmux](https://github.com/tmux/tmux): for session handling.
+- [Buildroot](https://buildroot.org/downloads/manual/manual.html): for building the embedded image.
+- [msmtp](https://github.com/marlam/msmtp): for emailing.
 
 # Previously Discussed Content
-- Socket Server: for turning the application as a daemon, handling multiple threads, and implementing a simple server.
-- Assignment 3 & 9: to use a similar structure-e.g., external tree, testing, etc.
+- Socket Server: for turning the application as a daemon, logging, and implementing custom flags.
+- Assignment 3 & 9: to use a similar structure-e.g., external tree, shell scripts, etc.
 
 # New Content
-- Email service
+- Computer vision (`OpenCV`) and email service (`msmtp`).
 
 # Shared Material
 - [OpenCV in Buildroot](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/OpenCV-3-Setup-in-Buildroot)
 - [RPI Hardware Support](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 - [RPI in Buildroot](https://www.stefanocottafavi.com/raspberry_buildroot_xcompile/)
+- [Cross-compiling OpenCV](https://learnopencv.com/build-and-install-opencv-4-for-raspberry-pi/)
 
 # Source Code Organization
 - [Buildroot](https://github.com/cu-ecen-aeld/final-project-nestoralfaro)
