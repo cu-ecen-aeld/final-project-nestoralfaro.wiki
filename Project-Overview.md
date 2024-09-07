@@ -12,7 +12,7 @@ OpenSpot aims to provide a practical solution for parking spot detection, thereb
 # Block Diagram
 ```mermaid
 flowchart LR
-	A["System boots up<br>(Buildroot)"] --> B("Capture new frame<br>(Logitech C270)")
+	A["System boots up<br>(RPI & Buildroot)"] --> B("Capture new frame<br>(Logitech C270)")
 	B --> C{"State changed?<br>(OpenCV)"}
 	C -->|Yes| D("Log & Email Results<br>(syslog & msmtp)")
 	C -->|No| B
