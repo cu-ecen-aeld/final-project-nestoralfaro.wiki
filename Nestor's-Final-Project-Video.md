@@ -2,7 +2,7 @@
 This page provides an overview of Nestor's contribution to the AESD Final Project: __OpenSpot__.
 
 # Video Outline
-The [video]() demonstrates:
+The [video](https://o365coloradoedu-my.sharepoint.com/:v:/g/personal/neal1597_colorado_edu/EbEROXfZhVlEq4NuXpyUSLUBDj8BILreH9KcZ9lCBSOc9g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=DfjBrO) demonstrates:
 - Overview and demo of the setup.
 - Challenges faced throughout the project.
 - Lessons Learned.
