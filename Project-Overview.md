@@ -31,6 +31,7 @@ flowchart LR
 - [tmux](https://github.com/tmux/tmux): for session handling.
 - [Buildroot](https://buildroot.org/downloads/manual/manual.html): for building the embedded image.
 - [msmtp](https://github.com/marlam/msmtp): for emailing.
+- [fzf](https://github.com/junegunn/fzf): for awesome cli fuzzy finding.
 
 # Previously Discussed Content
 - Socket Server: for turning the application as a daemon, logging, and implementing custom flags.
